@@ -1,4 +1,4 @@
-# AVA3 — Comunicação Serial Bidirecional entre Dois Arduino Uno R3
+# AVA3 - Comunicação Serial Bidirecional entre Dois Arduino Uno R3
 
 Projeto desenvolvido para a Atividade Avaliativa 3 (AVA3) da disciplina **Programação de Aplicações de Alto Desempenho** do curso de Engenharia da Computação da Universidade Veiga de Almeida (UVA).
 
@@ -6,16 +6,16 @@ Projeto desenvolvido para a Atividade Avaliativa 3 (AVA3) da disciplina **Progra
 
 O sistema implementa comunicação serial assíncrona (UART) bidirecional entre dois microcontroladores **Arduino Uno R3** simulados no **Tinkercad Circuits**. Cada placa possui um botão (*pushbutton*) e um LED indicador:
 
-* Pressionar o botão `BOT1` (Arduino 1 — esquerda) acende o `LED1` (Arduino 2 — direita).
-* Pressionar o botão `BOT2` (Arduino 2 — direita) acende o `LED2` (Arduino 1 — esquerda).
+* Pressionar o botão `BOT1` (Arduino 1 - esquerda) acende o `LED1` (Arduino 2 - direita).
+* Pressionar o botão `BOT2` (Arduino 2 - direita) acende o `LED2` (Arduino 1 - esquerda).
 
 ## Componentes utilizados
 
 | Componente | Quantidade | Lado esquerdo (Arduino 1 / `U1`) | Lado direito (Arduino 2 / `U2`) |
 | --- | :---: | --- | --- |
 | Arduino Uno R3 | 2 | Arduino `1` (`U1`) | Arduino `2` (`U2`) |
-| Pushbutton | 2 | `BOT1` (`SBOT1`) — pino `5` | `BOT2` (`SBOT2`) — pino `5` |
-| LED Vermelho | 2 | `LED2` (`DLED2`) — pino `A0` | `LED1` (`DLED1`) — pino `A0` |
+| Pushbutton | 2 | `BOT1` (`SBOT1`) - pino `5` | `BOT2` (`SBOT2`) - pino `5` |
+| LED Vermelho | 2 | `LED2` (`DLED2`) - pino `A0` | `LED1` (`DLED1`) - pino `A0` |
 | Resistor de $220\ \Omega$ | 2 | Resistor `2` (`R2`) | Resistor `1` (`R1`) |
 
 ## Ligações principais
@@ -45,7 +45,7 @@ O código-fonte está escrito em **C++ (framework Arduino)** e utiliza uma taxa 
 
 ## Autor
 
-* **Caio Ricardo Valadão dos Santos** — Engenharia da Computação (UVA)
+* **Caio Ricardo Valadão dos Santos** - Engenharia da Computação (UVA)
 
 ## Licença
 
